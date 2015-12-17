@@ -1,1 +1,1 @@
-Willkommen zu der Testumgebung wiki!
+Welcome!
